@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Valentines</title>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: rgb(255 153 153);
+            margin: 0;
+            font-family: 'Pacifico', cursive;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh; 
+            padding: 20px; 
+            box-sizing: border-box;
+        }
+
+        .box {
+            width: 100%;
+            max-width: 350px; 
+            background-color: white;
+            border: 2px solid yellow;
+            box-shadow: 0px 5px 15px rgba(255, 255, 0, 0.7);
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        #thankYouState, #nothankYouState {
+            display: none;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 25px;
+            flex-wrap: wrap;         }
+
+        button {
+            padding: 12px 25px;
+            font-size: 18px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: 700;
+            font-style: italic;
+            transition: transform 0.2s;
+            font-family: inherit;
+        }
+
+        button:active {
+            transform: scale(0.95); 
+        }
+
+        .box h2 {
+            color: rgb(255,102,102);
+            margin-top: 10px;
+            font-size: 1.5rem;         }
+
+        .bt1 { background-color: red; color: yellow; min-width: 100px; }
+        .bt2 { background-color: yellow; color: black; min-width: 100px; }
+
+        .couple-img, .sad-img {
+            width: 100%;
+            height: auto;             border-radius: 10px;
+            margin-top: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <div id="questionState">
+        <h2>Will You Be My Valentine Mere Shazil? ❤️</h2>
+        <div class="buttons">
+            <button class="bt1" onclick="showLove()">Yes 💛</button>
+            <button class="bt2" onclick="showHate()">No 💔</button>
+        </div>
+    </div>
+
+    <div id="thankYouState">
+        <h2>Thank you soo much ❤️</h2>
+        <img src="couple.jpg" alt="Us" class="couple-img">
+    </div>
+
+    <div id="nothankYouState">
+        <h2>Please... 🥺</h2>
+        <img src="sad.jpg" alt="Sad" class="sad-img">
+    </div>
+</div>
+
+<script>
+    function showLove() {
+        document.getElementById('questionState').style.display = 'none';
+        document.getElementById('thankYouState').style.display = 'block';
+        document.body.style.backgroundColor = "#ff4d6d";
+    }
+
+    function showHate() {
+        document.getElementById('questionState').style.display = 'none';
+        document.getElementById('nothankYouState').style.display = 'block';
+        document.body.style.backgroundColor = "#ff4d6d"; 
+    }
+</script>
+
+</body>
+</html>
